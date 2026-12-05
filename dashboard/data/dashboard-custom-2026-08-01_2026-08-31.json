@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T14:43:27Z",
+    "updatedAt": "2026-12-05T15:36:05Z",
     "period": {
       "preset": "custom",
       "start": "2026-08-01",
@@ -57,7 +57,7 @@
       },
       "flow": {
         "deliveryRate": 0.9855414908579465,
-        "openRate": 0.4742951269170757,
+        "openRate": 0.47429512691707587,
         "clickRate": 0.06062249628953076,
         "convRate": 0.007744415268105187,
         "gmv": 524584.83,
@@ -132,8 +132,8 @@
       },
       "flow": {
         "deliveryRate": 0.988504730745424,
-        "openRate": 0.4427052366043476,
-        "clickRate": 0.0767511861526076,
+        "openRate": 0.4427052366043474,
+        "clickRate": 0.07675118615260759,
         "convRate": 0.013149655604257984,
         "gmv": 101787.93,
         "conversions": 147,
@@ -308,7 +308,7 @@
       "flow": {
         "deliveryRate": 0.9988020365378856,
         "openRate": 0.22968712743628186,
-        "clickRate": 0.03058467466266866,
+        "clickRate": 0.030584674662668662,
         "convRate": 0.008995502248875561,
         "gmv": 28781716.0,
         "conversions": 30,
@@ -320,6 +320,218 @@
     }
   ],
   "siteWhy": {
+    "CA": {
+      "summary": "会员日 + 产品聚焦 Campaign；Flow Checkout 是全球标杆之一。",
+      "campaignBest": [
+        {
+          "name": "8.3 Backup Power Sale",
+          "subject": "⚡ Backup Power Sale | Up to 33% OFF",
+          "audience": "Active 60D",
+          "metrics": {
+            "recipients": 33314,
+            "openRate": 0.62175,
+            "clickRate": 0.03113,
+            "convRate": 0.00099,
+            "gmv": 52074.34002
+          },
+          "reasons": [
+            "Subject 点明主题：⚡ Backup Power Sale | Up to 33% OFF",
+            "受众：Active 60D",
+            "Active 分层，打开 62.2%",
+            "GMV 52K CAD"
+          ]
+        },
+        {
+          "name": "8.14 Backup Power Sale Last Call",
+          "subject": "⏰ Hurry: Backup Power Sale Expires in 3 Days",
+          "audience": "Active 60D",
+          "metrics": {
+            "recipients": 33030,
+            "openRate": 0.62543,
+            "clickRate": 0.02351,
+            "convRate": 0.00079,
+            "gmv": 39717.64962
+          },
+          "reasons": [
+            "Subject 点明主题：⏰ Hurry: Backup Power Sale Expires in 3 Days",
+            "受众：Active 60D",
+            "Active 分层，打开 62.5%",
+            "GMV 40K CAD"
+          ]
+        },
+        {
+          "name": "8.20 Member Day",
+          "subject": "⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings",
+          "audience": "Active 60D",
+          "metrics": {
+            "recipients": 32044,
+            "openRate": 0.64221,
+            "clickRate": 0.0328,
+            "convRate": 0.00115,
+            "gmv": 36917.25975
+          },
+          "reasons": [
+            "Subject 点明主题：⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings",
+            "受众：Active 60D",
+            "Active 分层，打开 64.2%",
+            "GMV 37K CAD"
+          ]
+        }
+      ],
+      "campaignWorst": [
+        {
+          "name": "8.5 Bucks",
+          "subject": "🎉All Your BLUETTI Bucks Are Now in One Balance!",
+          "audience": "Members-ALL",
+          "metrics": {
+            "recipients": 19900,
+            "openRate": 0.4309,
+            "clickRate": 0.02214,
+            "convRate": 0.00096,
+            "gmv": 18103.22
+          },
+          "reasons": [
+            "Subject 点明主题：🎉All Your BLUETTI Bucks Are Now in One Balance!",
+            "受众：Members-ALL",
+            "含 ALL 宽网，打开 43.1%"
+          ]
+        },
+        {
+          "name": "MKT Summer RV Roadtrip #2 Campaign Aug 4, 2026, 6:10 PM (clone)",
+          "subject": "📖 Summer Adventure Journal",
+          "audience": "Active 60D",
+          "metrics": {
+            "recipients": 33351,
+            "openRate": 0.59681,
+            "clickRate": 0.00924,
+            "convRate": 0.00033,
+            "gmv": 13188.48997
+          },
+          "reasons": [
+            "Subject 点明主题：📖 Summer Adventure Journal",
+            "受众：Active 60D",
+            "Active 分层，打开 59.7%",
+            "点击率低（0.9%）"
+          ]
+        },
+        {
+          "name": "8.28 Sora130 Repurchase",
+          "subject": "🔥 4 Days Left! SORA 130 Solar Panel + Extra 10% OFF",
+          "audience": "sora130复购",
+          "metrics": {
+            "recipients": 5516,
+            "openRate": 0.43982,
+            "clickRate": 0.03483,
+            "convRate": 0.00091,
+            "gmv": 2476.94
+          },
+          "reasons": [
+            "Subject 点明主题：🔥 4 Days Left! SORA 130 Solar Panel + Extra 10% OFF",
+            "受众：sora130复购"
+          ]
+        }
+      ],
+      "flowBest": [
+        {
+          "name": "Welcome flow_V1",
+          "subject": "—",
+          "audience": "—",
+          "metrics": {
+            "recipients": 2465,
+            "openRate": 0.65998,
+            "clickRate": 0.14379,
+            "convRate": 0.0282671036460467,
+            "gmv": 100073.35972
+          },
+          "reasons": [
+            "转化 2.83%",
+            "GMV 100K CAD",
+            "打开 66.0%"
+          ]
+        },
+        {
+          "name": "弃单挽回-Checkout Abandoned Flow_V1",
+          "subject": "—",
+          "audience": "—",
+          "metrics": {
+            "recipients": 1288,
+            "openRate": 0.5900252377240842,
+            "clickRate": 0.12782382696804362,
+            "convRate": 0.03897116134060795,
+            "gmv": 54937.89022
+          },
+          "reasons": [
+            "转化 3.90%",
+            "GMV 55K CAD",
+            "打开 59.0%"
+          ]
+        },
+        {
+          "name": "弃单挽回-Checkout Abandoned Flow_V2",
+          "subject": "—",
+          "audience": "—",
+          "metrics": {
+            "recipients": 361,
+            "openRate": 0.6005591620111732,
+            "clickRate": 0.15921871508379892,
+            "convRate": 0.08379888268156424,
+            "gmv": 34073.23976
+          },
+          "reasons": [
+            "转化 8.38%",
+            "GMV 34K CAD",
+            "打开 60.1%"
+          ]
+        }
+      ],
+      "flowWorst": [
+        {
+          "name": "Predicted Next Order FLOW",
+          "subject": "—",
+          "audience": "—",
+          "metrics": {
+            "recipients": 794,
+            "openRate": 0.62453,
+            "clickRate": 0.05942000000000001,
+            "convRate": 0.0012642225031605564,
+            "gmv": 0.0
+          },
+          "reasons": [
+            "近 30 天无 GMV"
+          ]
+        },
+        {
+          "name": "售后相关-how to use SOC",
+          "subject": "—",
+          "audience": "—",
+          "metrics": {
+            "recipients": 750,
+            "openRate": 0.67068,
+            "clickRate": 0.03614,
+            "convRate": 0.002677376171352075,
+            "gmv": 220.81
+          },
+          "reasons": [
+            "售后相关-how to use SOC"
+          ]
+        },
+        {
+          "name": "用户购后体验问卷",
+          "subject": "—",
+          "audience": "—",
+          "metrics": {
+            "recipients": 1085,
+            "openRate": 0.57778,
+            "clickRate": 0.10926,
+            "convRate": 0.000925925925925926,
+            "gmv": 38.98
+          },
+          "reasons": [
+            "用户购后体验问卷"
+          ]
+        }
+      ]
+    },
     "AU": {
       "summary": "EOFY + Active 30D 是 AU Campaign 密码；Flow Checkout 转化 4.8%。",
       "campaignBest": [
@@ -541,218 +753,6 @@
           },
           "reasons": [
             "List Hygiene 序列，低打开为预期行为"
-          ]
-        }
-      ]
-    },
-    "CA": {
-      "summary": "会员日 + 产品聚焦 Campaign；Flow Checkout 是全球标杆之一。",
-      "campaignBest": [
-        {
-          "name": "8.3 Backup Power Sale",
-          "subject": "⚡ Backup Power Sale | Up to 33% OFF",
-          "audience": "Active 60D",
-          "metrics": {
-            "recipients": 33314,
-            "openRate": 0.62175,
-            "clickRate": 0.03113,
-            "convRate": 0.00099,
-            "gmv": 52074.34002
-          },
-          "reasons": [
-            "Subject 点明主题：⚡ Backup Power Sale | Up to 33% OFF",
-            "受众：Active 60D",
-            "Active 分层，打开 62.2%",
-            "GMV 52K CAD"
-          ]
-        },
-        {
-          "name": "8.14 Backup Power Sale Last Call",
-          "subject": "⏰ Hurry: Backup Power Sale Expires in 3 Days",
-          "audience": "Active 60D",
-          "metrics": {
-            "recipients": 33030,
-            "openRate": 0.62543,
-            "clickRate": 0.02351,
-            "convRate": 0.00079,
-            "gmv": 39717.64962
-          },
-          "reasons": [
-            "Subject 点明主题：⏰ Hurry: Backup Power Sale Expires in 3 Days",
-            "受众：Active 60D",
-            "Active 分层，打开 62.5%",
-            "GMV 40K CAD"
-          ]
-        },
-        {
-          "name": "8.20 Member Day",
-          "subject": "⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings",
-          "audience": "Active 60D",
-          "metrics": {
-            "recipients": 32044,
-            "openRate": 0.64221,
-            "clickRate": 0.0328,
-            "convRate": 0.00115,
-            "gmv": 36917.25975
-          },
-          "reasons": [
-            "Subject 点明主题：⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings",
-            "受众：Active 60D",
-            "Active 分层，打开 64.2%",
-            "GMV 37K CAD"
-          ]
-        }
-      ],
-      "campaignWorst": [
-        {
-          "name": "8.5 Bucks",
-          "subject": "🎉All Your BLUETTI Bucks Are Now in One Balance!",
-          "audience": "Members-ALL",
-          "metrics": {
-            "recipients": 19900,
-            "openRate": 0.4309,
-            "clickRate": 0.02214,
-            "convRate": 0.00096,
-            "gmv": 18103.22
-          },
-          "reasons": [
-            "Subject 点明主题：🎉All Your BLUETTI Bucks Are Now in One Balance!",
-            "受众：Members-ALL",
-            "含 ALL 宽网，打开 43.1%"
-          ]
-        },
-        {
-          "name": "MKT Summer RV Roadtrip #2 Campaign Aug 4, 2026, 6:10 PM (clone)",
-          "subject": "📖 Summer Adventure Journal",
-          "audience": "Active 60D",
-          "metrics": {
-            "recipients": 33351,
-            "openRate": 0.59681,
-            "clickRate": 0.00924,
-            "convRate": 0.00033,
-            "gmv": 13188.48997
-          },
-          "reasons": [
-            "Subject 点明主题：📖 Summer Adventure Journal",
-            "受众：Active 60D",
-            "Active 分层，打开 59.7%",
-            "点击率低（0.9%）"
-          ]
-        },
-        {
-          "name": "8.28 Sora130 Repurchase",
-          "subject": "🔥 4 Days Left! SORA 130 Solar Panel + Extra 10% OFF",
-          "audience": "sora130复购",
-          "metrics": {
-            "recipients": 5516,
-            "openRate": 0.43982,
-            "clickRate": 0.03483,
-            "convRate": 0.00091,
-            "gmv": 2476.94
-          },
-          "reasons": [
-            "Subject 点明主题：🔥 4 Days Left! SORA 130 Solar Panel + Extra 10% OFF",
-            "受众：sora130复购"
-          ]
-        }
-      ],
-      "flowBest": [
-        {
-          "name": "Welcome flow_V1",
-          "subject": "—",
-          "audience": "—",
-          "metrics": {
-            "recipients": 2465,
-            "openRate": 0.65998,
-            "clickRate": 0.14379,
-            "convRate": 0.0282671036460467,
-            "gmv": 100073.35972
-          },
-          "reasons": [
-            "转化 2.83%",
-            "GMV 100K CAD",
-            "打开 66.0%"
-          ]
-        },
-        {
-          "name": "弃单挽回-Checkout Abandoned Flow_V1",
-          "subject": "—",
-          "audience": "—",
-          "metrics": {
-            "recipients": 1288,
-            "openRate": 0.5900252377240842,
-            "clickRate": 0.12782382696804362,
-            "convRate": 0.03897116134060795,
-            "gmv": 54937.89022
-          },
-          "reasons": [
-            "转化 3.90%",
-            "GMV 55K CAD",
-            "打开 59.0%"
-          ]
-        },
-        {
-          "name": "弃单挽回-Checkout Abandoned Flow_V2",
-          "subject": "—",
-          "audience": "—",
-          "metrics": {
-            "recipients": 361,
-            "openRate": 0.6005591620111732,
-            "clickRate": 0.15921871508379892,
-            "convRate": 0.08379888268156424,
-            "gmv": 34073.23976
-          },
-          "reasons": [
-            "转化 8.38%",
-            "GMV 34K CAD",
-            "打开 60.1%"
-          ]
-        }
-      ],
-      "flowWorst": [
-        {
-          "name": "Predicted Next Order FLOW",
-          "subject": "—",
-          "audience": "—",
-          "metrics": {
-            "recipients": 794,
-            "openRate": 0.62453,
-            "clickRate": 0.05942000000000001,
-            "convRate": 0.0012642225031605564,
-            "gmv": 0.0
-          },
-          "reasons": [
-            "近 30 天无 GMV"
-          ]
-        },
-        {
-          "name": "售后相关-how to use SOC",
-          "subject": "—",
-          "audience": "—",
-          "metrics": {
-            "recipients": 750,
-            "openRate": 0.67068,
-            "clickRate": 0.03614,
-            "convRate": 0.002677376171352075,
-            "gmv": 220.81
-          },
-          "reasons": [
-            "售后相关-how to use SOC"
-          ]
-        },
-        {
-          "name": "用户购后体验问卷",
-          "subject": "—",
-          "audience": "—",
-          "metrics": {
-            "recipients": 1085,
-            "openRate": 0.57778,
-            "clickRate": 0.10926,
-            "convRate": 0.000925925925925926,
-            "gmv": 38.98
-          },
-          "reasons": [
-            "用户购后体验问卷"
           ]
         }
       ]
@@ -1118,7 +1118,7 @@
           "metrics": {
             "recipients": 998,
             "openRate": 0.46410496461071793,
-            "clickRate": 0.07987889787664307,
+            "clickRate": 0.07987889787664308,
             "convRate": 0.025278058645096056,
             "gmv": 16990.789969999998
           },
@@ -1135,7 +1135,7 @@
           "metrics": {
             "recipients": 803,
             "openRate": 0.49875128428927673,
-            "clickRate": 0.0947627805486284,
+            "clickRate": 0.09476278054862843,
             "convRate": 0.02369077306733167,
             "gmv": 13599.66003
           },
@@ -2710,6 +2710,394 @@
     }
   },
   "sitePlaybook": {
+    "CA": {
+      "region": "CA",
+      "summary": "CA Campaign 本地负责；Flow 可作为北美 Checkout 模板同步给 US。",
+      "successCampaign": [
+        {
+          "name": "8.3 Backup Power Sale",
+          "type": "campaign",
+          "verdict": "copy",
+          "subject": "⚡ Backup Power Sale | Up to 33% OFF",
+          "audience": "Active 60D",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 33314,
+            "openRate": 0.62175,
+            "clickRate": 0.03113,
+            "convRate": 0.00099,
+            "gmv": 52074.34002,
+            "gmvLabel": "52K CAD"
+          },
+          "logicChain": [
+            "受众分层「Active 60D」→ 触达 33,314 人（Placed Order 统计口径）",
+            "「⚡ Backup Power Sale | Up to 33% OFF」 → 打开率 62.2%（接近站点均值 60.3%）",
+            "正文/CTA 有效 → 点击率 3.11%，引导用户进入落地页",
+            "落地转化 → 转化率 0.10%（Placed Order / 送达）",
+            "收入结果 → GMV 52K CAD（可复制此模式）"
+          ],
+          "action": "复制成功要素：Subject 点明主题：⚡ Backup Power Sale | Up to 33% OFF；下一场 Campaign 对齐受众与 Subject 模式",
+          "benchmark": {
+            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
+            "comparisons": [
+              "点击率 高于站点均值 30.3%",
+              "人均 GMV 高于站点均值 71.7%"
+            ]
+          }
+        },
+        {
+          "name": "8.14 Backup Power Sale Last Call",
+          "type": "campaign",
+          "verdict": "copy",
+          "subject": "⏰ Hurry: Backup Power Sale Expires in 3 Days",
+          "audience": "Active 60D",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 33030,
+            "openRate": 0.62543,
+            "clickRate": 0.02351,
+            "convRate": 0.00079,
+            "gmv": 39717.64962,
+            "gmvLabel": "40K CAD"
+          },
+          "logicChain": [
+            "受众分层「Active 60D」→ 触达 33,030 人（Placed Order 统计口径）",
+            "「⏰ Hurry: Backup Power Sale Expires in 3 Days」 → 打开率 62.5%（接近站点均值 60.3%）",
+            "正文/CTA 有效 → 点击率 2.35%，引导用户进入落地页",
+            "落地转化 → 转化率 0.08%（Placed Order / 送达）",
+            "收入结果 → GMV 40K CAD（可复制此模式）"
+          ],
+          "action": "复制成功要素：Subject 点明主题：⏰ Hurry: Backup Power Sale Expires in 3 Days；下一场 Campaign 对齐受众与 Subject 模式",
+          "benchmark": {
+            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
+            "comparisons": [
+              "人均 GMV 高于站点均值 32.1%"
+            ]
+          }
+        },
+        {
+          "name": "8.20 Member Day",
+          "type": "campaign",
+          "verdict": "copy",
+          "subject": "⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings",
+          "audience": "Active 60D",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 32044,
+            "openRate": 0.64221,
+            "clickRate": 0.0328,
+            "convRate": 0.00115,
+            "gmv": 36917.25975,
+            "gmvLabel": "37K CAD"
+          },
+          "logicChain": [
+            "受众分层「Active 60D」→ 触达 32,044 人（Placed Order 统计口径）",
+            "「⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings」 → 打开率 64.2%（接近站点均值 60.3%）",
+            "正文/CTA 有效 → 点击率 3.28%，引导用户进入落地页",
+            "落地转化 → 转化率 0.11%（Placed Order / 送达）",
+            "收入结果 → GMV 37K CAD（可复制此模式）"
+          ],
+          "action": "复制成功要素：Subject 点明主题：⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings；下一场 Campaign 对齐受众与 Subject 模式",
+          "benchmark": {
+            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
+            "comparisons": [
+              "点击率 高于站点均值 37.3%",
+              "转化率 高于站点均值 44.0%",
+              "人均 GMV 高于站点均值 26.6%"
+            ]
+          }
+        }
+      ],
+      "avoidCampaign": [
+        {
+          "name": "8.5 Bucks",
+          "type": "campaign",
+          "verdict": "avoid",
+          "subject": "🎉All Your BLUETTI Bucks Are Now in One Balance!",
+          "audience": "Members-ALL",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 19900,
+            "openRate": 0.4309,
+            "clickRate": 0.02214,
+            "convRate": 0.00096,
+            "gmv": 18103.22,
+            "gmvLabel": "18K CAD"
+          },
+          "logicChain": [
+            "受众分层「Members-ALL」→ 触达 19,900 人（Placed Order 统计口径）",
+            "「🎉All Your BLUETTI Bucks Are Now in One Balance!」 打开吸引力不足 → 打开率 43.1%（低于站点均值 60.3%）",
+            "正文/CTA 有效 → 点击率 2.21%，引导用户进入落地页",
+            "落地转化 → 转化率 0.10%（Placed Order / 送达）",
+            "收入结果 → GMV 18K CAD（GMV 未达预期）"
+          ],
+          "action": "避免同类 Subject/宽网组合；先 A/B Subject 或收窄至 Active 分层再发送",
+          "benchmark": {
+            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
+            "comparisons": [
+              "打开率 低于站点均值 28.5%"
+            ]
+          }
+        },
+        {
+          "name": "MKT Summer RV Roadtrip #2 Campaign Aug 4, 2026, 6:10 PM (clone)",
+          "type": "campaign",
+          "verdict": "avoid",
+          "subject": "📖 Summer Adventure Journal",
+          "audience": "Active 60D",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 33351,
+            "openRate": 0.59681,
+            "clickRate": 0.00924,
+            "convRate": 0.00033,
+            "gmv": 13188.48997,
+            "gmvLabel": "13K CAD"
+          },
+          "logicChain": [
+            "受众分层「Active 60D」→ 触达 33,351 人（Placed Order 统计口径）",
+            "「📖 Summer Adventure Journal」 → 打开率 59.7%（接近站点均值 60.3%）",
+            "点击表现中等 → 点击率 0.92%",
+            "落地转化 → 转化率 0.03%（Placed Order / 送达）",
+            "收入结果 → GMV 13K CAD（GMV 未达预期）"
+          ],
+          "action": "避免同类 Subject/宽网组合；先 A/B Subject 或收窄至 Active 分层再发送",
+          "benchmark": {
+            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
+            "comparisons": [
+              "点击率 低于站点均值 61.3%",
+              "转化率 低于站点均值 58.7%",
+              "人均 GMV 低于站点均值 56.6%"
+            ]
+          }
+        },
+        {
+          "name": "8.28 Sora130 Repurchase",
+          "type": "campaign",
+          "verdict": "avoid",
+          "subject": "🔥 4 Days Left! SORA 130 Solar Panel + Extra 10% OFF",
+          "audience": "sora130复购",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 5516,
+            "openRate": 0.43982,
+            "clickRate": 0.03483,
+            "convRate": 0.00091,
+            "gmv": 2476.94,
+            "gmvLabel": "2K CAD"
+          },
+          "logicChain": [
+            "受众分层「sora130复购」→ 触达 5,516 人（Placed Order 统计口径）",
+            "「🔥 4 Days Left! SORA 130 Solar Panel + Extra 10% OFF」 打开吸引力不足 → 打开率 44.0%（低于站点均值 60.3%）",
+            "正文/CTA 有效 → 点击率 3.48%，引导用户进入落地页",
+            "落地转化 → 转化率 0.09%（Placed Order / 送达）",
+            "收入结果 → GMV 2K CAD（GMV 未达预期）"
+          ],
+          "action": "暂停类似主题 Campaign；用已验证的高 GMV 模板替换",
+          "benchmark": {
+            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
+            "comparisons": [
+              "打开率 低于站点均值 27.0%",
+              "点击率 高于站点均值 45.8%",
+              "人均 GMV 低于站点均值 50.7%"
+            ]
+          }
+        }
+      ],
+      "successFlow": [
+        {
+          "name": "Welcome flow_V1",
+          "type": "flow",
+          "verdict": "copy",
+          "subject": "—",
+          "audience": "—",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 2465,
+            "openRate": 0.65998,
+            "clickRate": 0.14379,
+            "convRate": 0.0282671036460467,
+            "gmv": 100073.35972,
+            "gmvLabel": "100K CAD"
+          },
+          "logicChain": [
+            "Welcome 触发 → 序列内发送 2,465 封（近 30 天）",
+            "打开率 66.0%，与站点 Flow 均值 62.5% 相当",
+            "序列内 CTA 有效 → 点击率 14.38%，用户持续参与漏斗",
+            "强转化闭环 → 转化率 2.83%（显著高于站点 Flow 均值 2.27%）",
+            "GMV 结果 100K CAD（建议跨站复制序列结构）"
+          ],
+          "action": "复制 Welcome 首封 Subject 与步骤间隔；其他站点对齐序列长度",
+          "benchmark": {
+            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
+            "comparisons": [
+              "点击率 高于站点均值 25.4%",
+              "人均 GMV 高于站点均值 52.8%"
+            ]
+          }
+        },
+        {
+          "name": "弃单挽回-Checkout Abandoned Flow_V1",
+          "type": "flow",
+          "verdict": "copy",
+          "subject": "—",
+          "audience": "—",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 1288,
+            "openRate": 0.5900252377240842,
+            "clickRate": 0.12782382696804362,
+            "convRate": 0.03897116134060795,
+            "gmv": 54937.89022,
+            "gmvLabel": "55K CAD"
+          },
+          "logicChain": [
+            "Checkout/Cart 弃单 触发 → 序列内发送 1,288 封（近 30 天）",
+            "打开率 59.0%，与站点 Flow 均值 62.5% 相当",
+            "序列内 CTA 有效 → 点击率 12.78%，用户持续参与漏斗",
+            "强转化闭环 → 转化率 3.90%（显著高于站点 Flow 均值 2.27%）",
+            "GMV 结果 55K CAD（建议跨站复制序列结构）"
+          ],
+          "action": "将此 Checkout/Cart 序列结构复制至其他站点；校准本地币种 offer 与 send time",
+          "benchmark": {
+            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
+            "comparisons": [
+              "转化率 高于站点均值 71.9%",
+              "人均 GMV 高于站点均值 60.6%"
+            ]
+          }
+        },
+        {
+          "name": "弃单挽回-Checkout Abandoned Flow_V2",
+          "type": "flow",
+          "verdict": "copy",
+          "subject": "—",
+          "audience": "—",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 361,
+            "openRate": 0.6005591620111732,
+            "clickRate": 0.15921871508379892,
+            "convRate": 0.08379888268156424,
+            "gmv": 34073.23976,
+            "gmvLabel": "34K CAD"
+          },
+          "logicChain": [
+            "Checkout/Cart 弃单 触发 → 序列内发送 361 封（近 30 天）",
+            "打开率 60.1%，与站点 Flow 均值 62.5% 相当",
+            "序列内 CTA 有效 → 点击率 15.92%，用户持续参与漏斗",
+            "强转化闭环 → 转化率 8.38%（显著高于站点 Flow 均值 2.27%）",
+            "GMV 结果 34K CAD（建议跨站复制序列结构）"
+          ],
+          "action": "将此 Checkout/Cart 序列结构复制至其他站点；校准本地币种 offer 与 send time",
+          "benchmark": {
+            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
+            "comparisons": [
+              "点击率 高于站点均值 38.8%",
+              "转化率 高于站点均值 269.7%",
+              "人均 GMV 高于站点均值 255.3%"
+            ]
+          }
+        }
+      ],
+      "avoidFlow": [
+        {
+          "name": "Predicted Next Order FLOW",
+          "type": "flow",
+          "verdict": "avoid",
+          "subject": "—",
+          "audience": "—",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 794,
+            "openRate": 0.62453,
+            "clickRate": 0.05942000000000001,
+            "convRate": 0.0012642225031605564,
+            "gmv": 0,
+            "gmvLabel": "0 CAD"
+          },
+          "logicChain": [
+            "生命周期触发 触发 → 序列内发送 794 封（近 30 天）",
+            "打开率 62.5%，与站点 Flow 均值 62.5% 相当",
+            "序列内 CTA 有效 → 点击率 5.94%，用户持续参与漏斗",
+            "转化 0.13% → Placed Order 归因至本序列",
+            "GMV 为 0 → 评估降频、合并步骤或下线"
+          ],
+          "action": "评估降频或合并步骤；若 60 天仍无 GMV 考虑下线",
+          "benchmark": {
+            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
+            "comparisons": [
+              "点击率 低于站点均值 48.2%",
+              "转化率 低于站点均值 94.4%",
+              "人均 GMV 低于站点均值 100.0%"
+            ]
+          }
+        },
+        {
+          "name": "售后相关-how to use SOC",
+          "type": "flow",
+          "verdict": "avoid",
+          "subject": "—",
+          "audience": "—",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 750,
+            "openRate": 0.67068,
+            "clickRate": 0.03614,
+            "convRate": 0.002677376171352075,
+            "gmv": 220.81,
+            "gmvLabel": "221 CAD"
+          },
+          "logicChain": [
+            "生命周期触发 触发 → 序列内发送 750 封（近 30 天）",
+            "打开率 67.1%，与站点 Flow 均值 62.5% 相当",
+            "点击 3.61% → offer/商品推荐待加强",
+            "转化 0.27% → Placed Order 归因至本序列",
+            "GMV 结果 221 CAD（GMV 贡献不足）"
+          ],
+          "action": "检查 offer/CTA 与同类型优秀 Flow 逐步对比，优先修复转化最弱步骤",
+          "benchmark": {
+            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
+            "comparisons": [
+              "点击率 低于站点均值 68.5%",
+              "转化率 低于站点均值 88.2%",
+              "人均 GMV 低于站点均值 98.9%"
+            ]
+          }
+        },
+        {
+          "name": "用户购后体验问卷",
+          "type": "flow",
+          "verdict": "avoid",
+          "subject": "—",
+          "audience": "—",
+          "dataSource": "Klaviyo 近30天 Placed Order",
+          "metrics": {
+            "recipients": 1085,
+            "openRate": 0.57778,
+            "clickRate": 0.10926,
+            "convRate": 0.000925925925925926,
+            "gmv": 38.98,
+            "gmvLabel": "39 CAD"
+          },
+          "logicChain": [
+            "生命周期触发 触发 → 序列内发送 1,085 封（近 30 天）",
+            "打开率 57.8%，与站点 Flow 均值 62.5% 相当",
+            "序列内 CTA 有效 → 点击率 10.93%，用户持续参与漏斗",
+            "转化 0.09% → Placed Order 归因至本序列",
+            "GMV 结果 39 CAD（GMV 贡献不足）"
+          ],
+          "action": "检查 offer/CTA 与同类型优秀 Flow 逐步对比，优先修复转化最弱步骤",
+          "benchmark": {
+            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
+            "comparisons": [
+              "转化率 低于站点均值 95.9%",
+              "人均 GMV 低于站点均值 99.9%"
+            ]
+          }
+        }
+      ]
+    },
     "AU": {
       "region": "AU",
       "summary": "Campaign 由 AU 本地运营；Flow 可复制 US Checkout 序列但需 EOFY/本地 send time 校准。",
@@ -3125,394 +3513,6 @@
               "点击率 低于站点均值 91.0%",
               "转化率 低于站点均值 100.0%",
               "人均 GMV 低于站点均值 100.0%"
-            ]
-          }
-        }
-      ]
-    },
-    "CA": {
-      "region": "CA",
-      "summary": "CA Campaign 本地负责；Flow 可作为北美 Checkout 模板同步给 US。",
-      "successCampaign": [
-        {
-          "name": "8.3 Backup Power Sale",
-          "type": "campaign",
-          "verdict": "copy",
-          "subject": "⚡ Backup Power Sale | Up to 33% OFF",
-          "audience": "Active 60D",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 33314,
-            "openRate": 0.62175,
-            "clickRate": 0.03113,
-            "convRate": 0.00099,
-            "gmv": 52074.34002,
-            "gmvLabel": "52K CAD"
-          },
-          "logicChain": [
-            "受众分层「Active 60D」→ 触达 33,314 人（Placed Order 统计口径）",
-            "「⚡ Backup Power Sale | Up to 33% OFF」 → 打开率 62.2%（接近站点均值 60.3%）",
-            "正文/CTA 有效 → 点击率 3.11%，引导用户进入落地页",
-            "落地转化 → 转化率 0.10%（Placed Order / 送达）",
-            "收入结果 → GMV 52K CAD（可复制此模式）"
-          ],
-          "action": "复制成功要素：Subject 点明主题：⚡ Backup Power Sale | Up to 33% OFF；下一场 Campaign 对齐受众与 Subject 模式",
-          "benchmark": {
-            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
-            "comparisons": [
-              "点击率 高于站点均值 30.3%",
-              "人均 GMV 高于站点均值 71.7%"
-            ]
-          }
-        },
-        {
-          "name": "8.14 Backup Power Sale Last Call",
-          "type": "campaign",
-          "verdict": "copy",
-          "subject": "⏰ Hurry: Backup Power Sale Expires in 3 Days",
-          "audience": "Active 60D",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 33030,
-            "openRate": 0.62543,
-            "clickRate": 0.02351,
-            "convRate": 0.00079,
-            "gmv": 39717.64962,
-            "gmvLabel": "40K CAD"
-          },
-          "logicChain": [
-            "受众分层「Active 60D」→ 触达 33,030 人（Placed Order 统计口径）",
-            "「⏰ Hurry: Backup Power Sale Expires in 3 Days」 → 打开率 62.5%（接近站点均值 60.3%）",
-            "正文/CTA 有效 → 点击率 2.35%，引导用户进入落地页",
-            "落地转化 → 转化率 0.08%（Placed Order / 送达）",
-            "收入结果 → GMV 40K CAD（可复制此模式）"
-          ],
-          "action": "复制成功要素：Subject 点明主题：⏰ Hurry: Backup Power Sale Expires in 3 Days；下一场 Campaign 对齐受众与 Subject 模式",
-          "benchmark": {
-            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
-            "comparisons": [
-              "人均 GMV 高于站点均值 32.1%"
-            ]
-          }
-        },
-        {
-          "name": "8.20 Member Day",
-          "type": "campaign",
-          "verdict": "copy",
-          "subject": "⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings",
-          "audience": "Active 60D",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 32044,
-            "openRate": 0.64221,
-            "clickRate": 0.0328,
-            "convRate": 0.00115,
-            "gmv": 36917.25975,
-            "gmvLabel": "37K CAD"
-          },
-          "logicChain": [
-            "受众分层「Active 60D」→ 触达 32,044 人（Placed Order 统计口径）",
-            "「⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings」 → 打开率 64.2%（接近站点均值 60.3%）",
-            "正文/CTA 有效 → 点击率 3.28%，引导用户进入落地页",
-            "落地转化 → 转化率 0.11%（Placed Order / 送达）",
-            "收入结果 → GMV 37K CAD（可复制此模式）"
-          ],
-          "action": "复制成功要素：Subject 点明主题：⚡Member‑Exclusive Offer | Stack Points + Cash For Extra Savings；下一场 Campaign 对齐受众与 Subject 模式",
-          "benchmark": {
-            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
-            "comparisons": [
-              "点击率 高于站点均值 37.3%",
-              "转化率 高于站点均值 44.0%",
-              "人均 GMV 高于站点均值 26.6%"
-            ]
-          }
-        }
-      ],
-      "avoidCampaign": [
-        {
-          "name": "8.5 Bucks",
-          "type": "campaign",
-          "verdict": "avoid",
-          "subject": "🎉All Your BLUETTI Bucks Are Now in One Balance!",
-          "audience": "Members-ALL",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 19900,
-            "openRate": 0.4309,
-            "clickRate": 0.02214,
-            "convRate": 0.00096,
-            "gmv": 18103.22,
-            "gmvLabel": "18K CAD"
-          },
-          "logicChain": [
-            "受众分层「Members-ALL」→ 触达 19,900 人（Placed Order 统计口径）",
-            "「🎉All Your BLUETTI Bucks Are Now in One Balance!」 打开吸引力不足 → 打开率 43.1%（低于站点均值 60.3%）",
-            "正文/CTA 有效 → 点击率 2.21%，引导用户进入落地页",
-            "落地转化 → 转化率 0.10%（Placed Order / 送达）",
-            "收入结果 → GMV 18K CAD（GMV 未达预期）"
-          ],
-          "action": "避免同类 Subject/宽网组合；先 A/B Subject 或收窄至 Active 分层再发送",
-          "benchmark": {
-            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
-            "comparisons": [
-              "打开率 低于站点均值 28.5%"
-            ]
-          }
-        },
-        {
-          "name": "MKT Summer RV Roadtrip #2 Campaign Aug 4, 2026, 6:10 PM (clone)",
-          "type": "campaign",
-          "verdict": "avoid",
-          "subject": "📖 Summer Adventure Journal",
-          "audience": "Active 60D",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 33351,
-            "openRate": 0.59681,
-            "clickRate": 0.00924,
-            "convRate": 0.00033,
-            "gmv": 13188.48997,
-            "gmvLabel": "13K CAD"
-          },
-          "logicChain": [
-            "受众分层「Active 60D」→ 触达 33,351 人（Placed Order 统计口径）",
-            "「📖 Summer Adventure Journal」 → 打开率 59.7%（接近站点均值 60.3%）",
-            "点击表现中等 → 点击率 0.92%",
-            "落地转化 → 转化率 0.03%（Placed Order / 送达）",
-            "收入结果 → GMV 13K CAD（GMV 未达预期）"
-          ],
-          "action": "避免同类 Subject/宽网组合；先 A/B Subject 或收窄至 Active 分层再发送",
-          "benchmark": {
-            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
-            "comparisons": [
-              "点击率 低于站点均值 61.3%",
-              "转化率 低于站点均值 58.7%",
-              "人均 GMV 低于站点均值 56.6%"
-            ]
-          }
-        },
-        {
-          "name": "8.28 Sora130 Repurchase",
-          "type": "campaign",
-          "verdict": "avoid",
-          "subject": "🔥 4 Days Left! SORA 130 Solar Panel + Extra 10% OFF",
-          "audience": "sora130复购",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 5516,
-            "openRate": 0.43982,
-            "clickRate": 0.03483,
-            "convRate": 0.00091,
-            "gmv": 2476.94,
-            "gmvLabel": "2K CAD"
-          },
-          "logicChain": [
-            "受众分层「sora130复购」→ 触达 5,516 人（Placed Order 统计口径）",
-            "「🔥 4 Days Left! SORA 130 Solar Panel + Extra 10% OFF」 打开吸引力不足 → 打开率 44.0%（低于站点均值 60.3%）",
-            "正文/CTA 有效 → 点击率 3.48%，引导用户进入落地页",
-            "落地转化 → 转化率 0.09%（Placed Order / 送达）",
-            "收入结果 → GMV 2K CAD（GMV 未达预期）"
-          ],
-          "action": "暂停类似主题 Campaign；用已验证的高 GMV 模板替换",
-          "benchmark": {
-            "summary": "对比站点 Campaign 均值：打开 60.3% · 点击 2.39% · 转化 0.08% · GMV 236K CAD",
-            "comparisons": [
-              "打开率 低于站点均值 27.0%",
-              "点击率 高于站点均值 45.8%",
-              "人均 GMV 低于站点均值 50.7%"
-            ]
-          }
-        }
-      ],
-      "successFlow": [
-        {
-          "name": "Welcome flow_V1",
-          "type": "flow",
-          "verdict": "copy",
-          "subject": "—",
-          "audience": "—",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 2465,
-            "openRate": 0.65998,
-            "clickRate": 0.14379,
-            "convRate": 0.0282671036460467,
-            "gmv": 100073.35972,
-            "gmvLabel": "100K CAD"
-          },
-          "logicChain": [
-            "Welcome 触发 → 序列内发送 2,465 封（近 30 天）",
-            "打开率 66.0%，与站点 Flow 均值 62.5% 相当",
-            "序列内 CTA 有效 → 点击率 14.38%，用户持续参与漏斗",
-            "强转化闭环 → 转化率 2.83%（显著高于站点 Flow 均值 2.27%）",
-            "GMV 结果 100K CAD（建议跨站复制序列结构）"
-          ],
-          "action": "复制 Welcome 首封 Subject 与步骤间隔；其他站点对齐序列长度",
-          "benchmark": {
-            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
-            "comparisons": [
-              "点击率 高于站点均值 25.4%",
-              "人均 GMV 高于站点均值 52.8%"
-            ]
-          }
-        },
-        {
-          "name": "弃单挽回-Checkout Abandoned Flow_V1",
-          "type": "flow",
-          "verdict": "copy",
-          "subject": "—",
-          "audience": "—",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 1288,
-            "openRate": 0.5900252377240842,
-            "clickRate": 0.12782382696804362,
-            "convRate": 0.03897116134060795,
-            "gmv": 54937.89022,
-            "gmvLabel": "55K CAD"
-          },
-          "logicChain": [
-            "Checkout/Cart 弃单 触发 → 序列内发送 1,288 封（近 30 天）",
-            "打开率 59.0%，与站点 Flow 均值 62.5% 相当",
-            "序列内 CTA 有效 → 点击率 12.78%，用户持续参与漏斗",
-            "强转化闭环 → 转化率 3.90%（显著高于站点 Flow 均值 2.27%）",
-            "GMV 结果 55K CAD（建议跨站复制序列结构）"
-          ],
-          "action": "将此 Checkout/Cart 序列结构复制至其他站点；校准本地币种 offer 与 send time",
-          "benchmark": {
-            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
-            "comparisons": [
-              "转化率 高于站点均值 71.9%",
-              "人均 GMV 高于站点均值 60.6%"
-            ]
-          }
-        },
-        {
-          "name": "弃单挽回-Checkout Abandoned Flow_V2",
-          "type": "flow",
-          "verdict": "copy",
-          "subject": "—",
-          "audience": "—",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 361,
-            "openRate": 0.6005591620111732,
-            "clickRate": 0.15921871508379892,
-            "convRate": 0.08379888268156424,
-            "gmv": 34073.23976,
-            "gmvLabel": "34K CAD"
-          },
-          "logicChain": [
-            "Checkout/Cart 弃单 触发 → 序列内发送 361 封（近 30 天）",
-            "打开率 60.1%，与站点 Flow 均值 62.5% 相当",
-            "序列内 CTA 有效 → 点击率 15.92%，用户持续参与漏斗",
-            "强转化闭环 → 转化率 8.38%（显著高于站点 Flow 均值 2.27%）",
-            "GMV 结果 34K CAD（建议跨站复制序列结构）"
-          ],
-          "action": "将此 Checkout/Cart 序列结构复制至其他站点；校准本地币种 offer 与 send time",
-          "benchmark": {
-            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
-            "comparisons": [
-              "点击率 高于站点均值 38.8%",
-              "转化率 高于站点均值 269.7%",
-              "人均 GMV 高于站点均值 255.3%"
-            ]
-          }
-        }
-      ],
-      "avoidFlow": [
-        {
-          "name": "Predicted Next Order FLOW",
-          "type": "flow",
-          "verdict": "avoid",
-          "subject": "—",
-          "audience": "—",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 794,
-            "openRate": 0.62453,
-            "clickRate": 0.05942000000000001,
-            "convRate": 0.0012642225031605564,
-            "gmv": 0,
-            "gmvLabel": "0 CAD"
-          },
-          "logicChain": [
-            "生命周期触发 触发 → 序列内发送 794 封（近 30 天）",
-            "打开率 62.5%，与站点 Flow 均值 62.5% 相当",
-            "序列内 CTA 有效 → 点击率 5.94%，用户持续参与漏斗",
-            "转化 0.13% → Placed Order 归因至本序列",
-            "GMV 为 0 → 评估降频、合并步骤或下线"
-          ],
-          "action": "评估降频或合并步骤；若 60 天仍无 GMV 考虑下线",
-          "benchmark": {
-            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
-            "comparisons": [
-              "点击率 低于站点均值 48.2%",
-              "转化率 低于站点均值 94.4%",
-              "人均 GMV 低于站点均值 100.0%"
-            ]
-          }
-        },
-        {
-          "name": "售后相关-how to use SOC",
-          "type": "flow",
-          "verdict": "avoid",
-          "subject": "—",
-          "audience": "—",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 750,
-            "openRate": 0.67068,
-            "clickRate": 0.03614,
-            "convRate": 0.002677376171352075,
-            "gmv": 220.81,
-            "gmvLabel": "221 CAD"
-          },
-          "logicChain": [
-            "生命周期触发 触发 → 序列内发送 750 封（近 30 天）",
-            "打开率 67.1%，与站点 Flow 均值 62.5% 相当",
-            "点击 3.61% → offer/商品推荐待加强",
-            "转化 0.27% → Placed Order 归因至本序列",
-            "GMV 结果 221 CAD（GMV 贡献不足）"
-          ],
-          "action": "检查 offer/CTA 与同类型优秀 Flow 逐步对比，优先修复转化最弱步骤",
-          "benchmark": {
-            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
-            "comparisons": [
-              "点击率 低于站点均值 68.5%",
-              "转化率 低于站点均值 88.2%",
-              "人均 GMV 低于站点均值 98.9%"
-            ]
-          }
-        },
-        {
-          "name": "用户购后体验问卷",
-          "type": "flow",
-          "verdict": "avoid",
-          "subject": "—",
-          "audience": "—",
-          "dataSource": "Klaviyo 近30天 Placed Order",
-          "metrics": {
-            "recipients": 1085,
-            "openRate": 0.57778,
-            "clickRate": 0.10926,
-            "convRate": 0.000925925925925926,
-            "gmv": 38.98,
-            "gmvLabel": "39 CAD"
-          },
-          "logicChain": [
-            "生命周期触发 触发 → 序列内发送 1,085 封（近 30 天）",
-            "打开率 57.8%，与站点 Flow 均值 62.5% 相当",
-            "序列内 CTA 有效 → 点击率 10.93%，用户持续参与漏斗",
-            "转化 0.09% → Placed Order 归因至本序列",
-            "GMV 结果 39 CAD（GMV 贡献不足）"
-          ],
-          "action": "检查 offer/CTA 与同类型优秀 Flow 逐步对比，优先修复转化最弱步骤",
-          "benchmark": {
-            "summary": "对比站点 Flow 均值：打开 62.5% · 点击 11.47% · 转化 2.27% · GMV 234K CAD",
-            "comparisons": [
-              "转化率 低于站点均值 95.9%",
-              "人均 GMV 低于站点均值 99.9%"
             ]
           }
         }
@@ -4172,7 +4172,7 @@
           "metrics": {
             "recipients": 998,
             "openRate": 0.46410496461071793,
-            "clickRate": 0.07987889787664307,
+            "clickRate": 0.07987889787664308,
             "convRate": 0.025278058645096056,
             "gmv": 16990.789969999998,
             "gmvLabel": "17K GBP"
@@ -4203,7 +4203,7 @@
           "metrics": {
             "recipients": 803,
             "openRate": 0.49875128428927673,
-            "clickRate": 0.0947627805486284,
+            "clickRate": 0.09476278054862843,
             "convRate": 0.02369077306733167,
             "gmv": 13599.66003,
             "gmvLabel": "14K GBP"
@@ -7135,6 +7135,293 @@
     }
   },
   "flowInsights": {
+    "CA::Welcome flow_V1": {
+      "id": "CA::Welcome flow_V1",
+      "region": "CA",
+      "name": "Welcome flow_V1",
+      "status": "live",
+      "currency": "CAD",
+      "tags": [
+        "best"
+      ],
+      "summary": "表现优秀",
+      "metrics": {
+        "recipients": 2465,
+        "openRate": 0.65998,
+        "clickRate": 0.14379,
+        "convRate": 0.0282671036460467,
+        "gmv": 100073.35972,
+        "gmvLabel": "100K CAD"
+      },
+      "strengths": [
+        "转化 2.83%",
+        "GMV 100K CAD",
+        "打开 66.0%"
+      ],
+      "improvements": [],
+      "alerts": []
+    },
+    "CA::弃单挽回-Checkout Abandoned Flow_V1": {
+      "id": "CA::弃单挽回-Checkout Abandoned Flow_V1",
+      "region": "CA",
+      "name": "弃单挽回-Checkout Abandoned Flow_V1",
+      "status": "draft",
+      "currency": "CAD",
+      "tags": [
+        "best",
+        "alert"
+      ],
+      "summary": "表现优秀 · 有待关注项",
+      "metrics": {
+        "recipients": 1288,
+        "openRate": 0.5900252377240842,
+        "clickRate": 0.12782382696804362,
+        "convRate": 0.03897116134060795,
+        "gmv": 54937.89022,
+        "gmvLabel": "55K CAD"
+      },
+      "strengths": [
+        "转化 3.90%",
+        "GMV 55K CAD",
+        "打开 59.0%"
+      ],
+      "improvements": [
+        "Draft 状态但周期内有发送，需确认 Live / 合并 / 下线"
+      ],
+      "alerts": [
+        {
+          "priority": "P1",
+          "category": "Draft",
+          "issue": "Draft 状态仍有发送 · 近30天发送 1,288 · 打开 59.0% · 点击 12.78% · GMV 55K CAD",
+          "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
+        }
+      ]
+    },
+    "CA::弃单挽回-Checkout Abandoned Flow_V2": {
+      "id": "CA::弃单挽回-Checkout Abandoned Flow_V2",
+      "region": "CA",
+      "name": "弃单挽回-Checkout Abandoned Flow_V2",
+      "status": "live",
+      "currency": "CAD",
+      "tags": [
+        "best"
+      ],
+      "summary": "表现优秀",
+      "metrics": {
+        "recipients": 361,
+        "openRate": 0.6005591620111732,
+        "clickRate": 0.15921871508379892,
+        "convRate": 0.08379888268156424,
+        "gmv": 34073.23976,
+        "gmvLabel": "34K CAD"
+      },
+      "strengths": [
+        "转化 8.38%",
+        "GMV 34K CAD",
+        "打开 60.1%"
+      ],
+      "improvements": [],
+      "alerts": []
+    },
+    "CA::弃单挽回-Cart Abandoned Flow_V1": {
+      "id": "CA::弃单挽回-Cart Abandoned Flow_V1",
+      "region": "CA",
+      "name": "弃单挽回-Cart Abandoned Flow_V1",
+      "status": "draft",
+      "currency": "CAD",
+      "tags": [
+        "alert"
+      ],
+      "summary": "有待关注项",
+      "metrics": {
+        "recipients": 483,
+        "openRate": 0.6819131600831602,
+        "clickRate": 0.14552987525987526,
+        "convRate": 0.031185031185031187,
+        "gmv": 24529.30972,
+        "gmvLabel": "25K CAD"
+      },
+      "strengths": [
+        "转化 3.12%，GMV 25K CAD"
+      ],
+      "improvements": [
+        "Draft 状态但周期内有发送，需确认 Live / 合并 / 下线"
+      ],
+      "alerts": [
+        {
+          "priority": "P1",
+          "category": "Draft",
+          "issue": "Draft 状态仍有发送 · 近30天发送 483 · 打开 68.2% · 点击 14.55% · GMV 25K CAD",
+          "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
+        }
+      ]
+    },
+    "CA::用户教育-Helpmechooes流程": {
+      "id": "CA::用户教育-Helpmechooes流程",
+      "region": "CA",
+      "name": "用户教育-Helpmechooes流程",
+      "status": "live",
+      "currency": "CAD",
+      "tags": [],
+      "summary": "常规监控",
+      "metrics": {
+        "recipients": 946,
+        "openRate": 0.65042,
+        "clickRate": 0.13347,
+        "convRate": 0.009533898305084746,
+        "gmv": 11624.77014,
+        "gmvLabel": "12K CAD"
+      },
+      "strengths": [
+        "转化 0.95%，GMV 12K CAD"
+      ],
+      "improvements": [
+        "暂无显著问题，保持监控即可"
+      ],
+      "alerts": []
+    },
+    "CA::弃单挽回-Cart Abandoned Flow_V2": {
+      "id": "CA::弃单挽回-Cart Abandoned Flow_V2",
+      "region": "CA",
+      "name": "弃单挽回-Cart Abandoned Flow_V2",
+      "status": "live",
+      "currency": "CAD",
+      "tags": [],
+      "summary": "常规监控",
+      "metrics": {
+        "recipients": 264,
+        "openRate": 0.6387800760456274,
+        "clickRate": 0.11026642585551333,
+        "convRate": 0.045627376425855515,
+        "gmv": 8904.01011,
+        "gmvLabel": "9K CAD"
+      },
+      "strengths": [
+        "转化 4.56%，GMV 9K CAD"
+      ],
+      "improvements": [
+        "暂无显著问题，保持监控即可"
+      ],
+      "alerts": []
+    },
+    "CA::售后相关-how to use SOC": {
+      "id": "CA::售后相关-how to use SOC",
+      "region": "CA",
+      "name": "售后相关-how to use SOC",
+      "status": "live",
+      "currency": "CAD",
+      "tags": [
+        "improve",
+        "alert"
+      ],
+      "summary": "有待关注项 · 有优化空间",
+      "metrics": {
+        "recipients": 750,
+        "openRate": 0.67068,
+        "clickRate": 0.03614,
+        "convRate": 0.002677376171352075,
+        "gmv": 220.81,
+        "gmvLabel": "221 CAD"
+      },
+      "strengths": [
+        "打开率 67.1% 表现良好"
+      ],
+      "improvements": [
+        "售后相关-how to use SOC"
+      ],
+      "alerts": [
+        {
+          "priority": "P2",
+          "category": "Other",
+          "issue": "Live 但转化偏弱 · 近30天发送 750 · 打开 67.1% · 点击 3.61% · GMV 221 CAD",
+          "action": "检查 offer / CTA，或与 Checkout 序列对比"
+        }
+      ]
+    },
+    "CA::用户购后体验问卷": {
+      "id": "CA::用户购后体验问卷",
+      "region": "CA",
+      "name": "用户购后体验问卷",
+      "status": "live",
+      "currency": "CAD",
+      "tags": [
+        "improve",
+        "alert"
+      ],
+      "summary": "有待关注项 · 有优化空间",
+      "metrics": {
+        "recipients": 1085,
+        "openRate": 0.57778,
+        "clickRate": 0.10926,
+        "convRate": 0.000925925925925926,
+        "gmv": 38.98,
+        "gmvLabel": "39 CAD"
+      },
+      "strengths": [
+        "打开率 57.8% 表现良好"
+      ],
+      "improvements": [
+        "用户购后体验问卷"
+      ],
+      "alerts": [
+        {
+          "priority": "P2",
+          "category": "Other",
+          "issue": "Live 但转化偏弱 · 近30天发送 1,085 · 打开 57.8% · 点击 10.93% · GMV 39 CAD",
+          "action": "检查 offer / CTA，或与 Checkout 序列对比"
+        }
+      ]
+    },
+    "CA::Predicted Next Order FLOW": {
+      "id": "CA::Predicted Next Order FLOW",
+      "region": "CA",
+      "name": "Predicted Next Order FLOW",
+      "status": "live",
+      "currency": "CAD",
+      "tags": [
+        "improve"
+      ],
+      "summary": "有优化空间",
+      "metrics": {
+        "recipients": 794,
+        "openRate": 0.62453,
+        "clickRate": 0.05942000000000001,
+        "convRate": 0.0012642225031605564,
+        "gmv": 0.0,
+        "gmvLabel": "0 CAD"
+      },
+      "strengths": [
+        "打开率 62.5% 表现良好"
+      ],
+      "improvements": [
+        "近 30 天无 GMV"
+      ],
+      "alerts": []
+    },
+    "CA::售后相关-购后半年问卷": {
+      "id": "CA::售后相关-购后半年问卷",
+      "region": "CA",
+      "name": "售后相关-购后半年问卷",
+      "status": "live",
+      "currency": "CAD",
+      "tags": [],
+      "summary": "常规监控",
+      "metrics": {
+        "recipients": 431,
+        "openRate": 0.46977,
+        "clickRate": 0.05116,
+        "convRate": 0.02558139534883721,
+        "gmv": 0.0,
+        "gmvLabel": "0 CAD"
+      },
+      "strengths": [
+        "打开率 47.0% 表现良好"
+      ],
+      "improvements": [
+        "暂无显著问题，保持监控即可"
+      ],
+      "alerts": []
+    },
     "AU::弃单挽回-Checkout Abandoned Flow_V2": {
       "id": "AU::弃单挽回-Checkout Abandoned Flow_V2",
       "region": "AU",
@@ -7464,293 +7751,6 @@
       "improvements": [],
       "alerts": []
     },
-    "CA::Welcome flow_V1": {
-      "id": "CA::Welcome flow_V1",
-      "region": "CA",
-      "name": "Welcome flow_V1",
-      "status": "live",
-      "currency": "CAD",
-      "tags": [
-        "best"
-      ],
-      "summary": "表现优秀",
-      "metrics": {
-        "recipients": 2465,
-        "openRate": 0.65998,
-        "clickRate": 0.14379,
-        "convRate": 0.0282671036460467,
-        "gmv": 100073.35972,
-        "gmvLabel": "100K CAD"
-      },
-      "strengths": [
-        "转化 2.83%",
-        "GMV 100K CAD",
-        "打开 66.0%"
-      ],
-      "improvements": [],
-      "alerts": []
-    },
-    "CA::弃单挽回-Checkout Abandoned Flow_V1": {
-      "id": "CA::弃单挽回-Checkout Abandoned Flow_V1",
-      "region": "CA",
-      "name": "弃单挽回-Checkout Abandoned Flow_V1",
-      "status": "draft",
-      "currency": "CAD",
-      "tags": [
-        "best",
-        "alert"
-      ],
-      "summary": "表现优秀 · 有待关注项",
-      "metrics": {
-        "recipients": 1288,
-        "openRate": 0.5900252377240842,
-        "clickRate": 0.12782382696804362,
-        "convRate": 0.03897116134060795,
-        "gmv": 54937.89022,
-        "gmvLabel": "55K CAD"
-      },
-      "strengths": [
-        "转化 3.90%",
-        "GMV 55K CAD",
-        "打开 59.0%"
-      ],
-      "improvements": [
-        "Draft 状态但周期内有发送，需确认 Live / 合并 / 下线"
-      ],
-      "alerts": [
-        {
-          "priority": "P1",
-          "category": "Draft",
-          "issue": "Draft 状态仍有发送 · 近30天发送 1,288 · 打开 59.0% · 点击 12.78% · GMV 55K CAD",
-          "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
-        }
-      ]
-    },
-    "CA::弃单挽回-Checkout Abandoned Flow_V2": {
-      "id": "CA::弃单挽回-Checkout Abandoned Flow_V2",
-      "region": "CA",
-      "name": "弃单挽回-Checkout Abandoned Flow_V2",
-      "status": "live",
-      "currency": "CAD",
-      "tags": [
-        "best"
-      ],
-      "summary": "表现优秀",
-      "metrics": {
-        "recipients": 361,
-        "openRate": 0.6005591620111732,
-        "clickRate": 0.15921871508379892,
-        "convRate": 0.08379888268156424,
-        "gmv": 34073.23976,
-        "gmvLabel": "34K CAD"
-      },
-      "strengths": [
-        "转化 8.38%",
-        "GMV 34K CAD",
-        "打开 60.1%"
-      ],
-      "improvements": [],
-      "alerts": []
-    },
-    "CA::弃单挽回-Cart Abandoned Flow_V1": {
-      "id": "CA::弃单挽回-Cart Abandoned Flow_V1",
-      "region": "CA",
-      "name": "弃单挽回-Cart Abandoned Flow_V1",
-      "status": "draft",
-      "currency": "CAD",
-      "tags": [
-        "alert"
-      ],
-      "summary": "有待关注项",
-      "metrics": {
-        "recipients": 483,
-        "openRate": 0.6819131600831602,
-        "clickRate": 0.14552987525987526,
-        "convRate": 0.031185031185031187,
-        "gmv": 24529.30972,
-        "gmvLabel": "25K CAD"
-      },
-      "strengths": [
-        "转化 3.12%，GMV 25K CAD"
-      ],
-      "improvements": [
-        "Draft 状态但周期内有发送，需确认 Live / 合并 / 下线"
-      ],
-      "alerts": [
-        {
-          "priority": "P1",
-          "category": "Draft",
-          "issue": "Draft 状态仍有发送 · 近30天发送 483 · 打开 68.2% · 点击 14.55% · GMV 25K CAD",
-          "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
-        }
-      ]
-    },
-    "CA::用户教育-Helpmechooes流程": {
-      "id": "CA::用户教育-Helpmechooes流程",
-      "region": "CA",
-      "name": "用户教育-Helpmechooes流程",
-      "status": "live",
-      "currency": "CAD",
-      "tags": [],
-      "summary": "常规监控",
-      "metrics": {
-        "recipients": 946,
-        "openRate": 0.65042,
-        "clickRate": 0.13347,
-        "convRate": 0.009533898305084746,
-        "gmv": 11624.77014,
-        "gmvLabel": "12K CAD"
-      },
-      "strengths": [
-        "转化 0.95%，GMV 12K CAD"
-      ],
-      "improvements": [
-        "暂无显著问题，保持监控即可"
-      ],
-      "alerts": []
-    },
-    "CA::弃单挽回-Cart Abandoned Flow_V2": {
-      "id": "CA::弃单挽回-Cart Abandoned Flow_V2",
-      "region": "CA",
-      "name": "弃单挽回-Cart Abandoned Flow_V2",
-      "status": "live",
-      "currency": "CAD",
-      "tags": [],
-      "summary": "常规监控",
-      "metrics": {
-        "recipients": 264,
-        "openRate": 0.6387800760456274,
-        "clickRate": 0.11026642585551333,
-        "convRate": 0.045627376425855515,
-        "gmv": 8904.01011,
-        "gmvLabel": "9K CAD"
-      },
-      "strengths": [
-        "转化 4.56%，GMV 9K CAD"
-      ],
-      "improvements": [
-        "暂无显著问题，保持监控即可"
-      ],
-      "alerts": []
-    },
-    "CA::售后相关-how to use SOC": {
-      "id": "CA::售后相关-how to use SOC",
-      "region": "CA",
-      "name": "售后相关-how to use SOC",
-      "status": "live",
-      "currency": "CAD",
-      "tags": [
-        "improve",
-        "alert"
-      ],
-      "summary": "有待关注项 · 有优化空间",
-      "metrics": {
-        "recipients": 750,
-        "openRate": 0.67068,
-        "clickRate": 0.03614,
-        "convRate": 0.002677376171352075,
-        "gmv": 220.81,
-        "gmvLabel": "221 CAD"
-      },
-      "strengths": [
-        "打开率 67.1% 表现良好"
-      ],
-      "improvements": [
-        "售后相关-how to use SOC"
-      ],
-      "alerts": [
-        {
-          "priority": "P2",
-          "category": "Other",
-          "issue": "Live 但转化偏弱 · 近30天发送 750 · 打开 67.1% · 点击 3.61% · GMV 221 CAD",
-          "action": "检查 offer / CTA，或与 Checkout 序列对比"
-        }
-      ]
-    },
-    "CA::用户购后体验问卷": {
-      "id": "CA::用户购后体验问卷",
-      "region": "CA",
-      "name": "用户购后体验问卷",
-      "status": "live",
-      "currency": "CAD",
-      "tags": [
-        "improve",
-        "alert"
-      ],
-      "summary": "有待关注项 · 有优化空间",
-      "metrics": {
-        "recipients": 1085,
-        "openRate": 0.57778,
-        "clickRate": 0.10926,
-        "convRate": 0.000925925925925926,
-        "gmv": 38.98,
-        "gmvLabel": "39 CAD"
-      },
-      "strengths": [
-        "打开率 57.8% 表现良好"
-      ],
-      "improvements": [
-        "用户购后体验问卷"
-      ],
-      "alerts": [
-        {
-          "priority": "P2",
-          "category": "Other",
-          "issue": "Live 但转化偏弱 · 近30天发送 1,085 · 打开 57.8% · 点击 10.93% · GMV 39 CAD",
-          "action": "检查 offer / CTA，或与 Checkout 序列对比"
-        }
-      ]
-    },
-    "CA::Predicted Next Order FLOW": {
-      "id": "CA::Predicted Next Order FLOW",
-      "region": "CA",
-      "name": "Predicted Next Order FLOW",
-      "status": "live",
-      "currency": "CAD",
-      "tags": [
-        "improve"
-      ],
-      "summary": "有优化空间",
-      "metrics": {
-        "recipients": 794,
-        "openRate": 0.62453,
-        "clickRate": 0.05942000000000001,
-        "convRate": 0.0012642225031605564,
-        "gmv": 0.0,
-        "gmvLabel": "0 CAD"
-      },
-      "strengths": [
-        "打开率 62.5% 表现良好"
-      ],
-      "improvements": [
-        "近 30 天无 GMV"
-      ],
-      "alerts": []
-    },
-    "CA::售后相关-购后半年问卷": {
-      "id": "CA::售后相关-购后半年问卷",
-      "region": "CA",
-      "name": "售后相关-购后半年问卷",
-      "status": "live",
-      "currency": "CAD",
-      "tags": [],
-      "summary": "常规监控",
-      "metrics": {
-        "recipients": 431,
-        "openRate": 0.46977,
-        "clickRate": 0.05116,
-        "convRate": 0.02558139534883721,
-        "gmv": 0.0,
-        "gmvLabel": "0 CAD"
-      },
-      "strengths": [
-        "打开率 47.0% 表现良好"
-      ],
-      "improvements": [
-        "暂无显著问题，保持监控即可"
-      ],
-      "alerts": []
-    },
     "US::Welcome Flow_V1": {
       "id": "US::Welcome Flow_V1",
       "region": "US",
@@ -7939,7 +7939,7 @@
       "metrics": {
         "recipients": 501,
         "openRate": 0.565128997995992,
-        "clickRate": 0.07414601202404808,
+        "clickRate": 0.0741460120240481,
         "convRate": 0.01002004008016032,
         "gmv": 9294.42004,
         "gmvLabel": "9K USD"
@@ -8309,7 +8309,7 @@
       "metrics": {
         "recipients": 998,
         "openRate": 0.46410496461071793,
-        "clickRate": 0.07987889787664307,
+        "clickRate": 0.07987889787664308,
         "convRate": 0.025278058645096056,
         "gmv": 16990.789969999998,
         "gmvLabel": "17K GBP"
@@ -8344,7 +8344,7 @@
       "metrics": {
         "recipients": 803,
         "openRate": 0.49875128428927673,
-        "clickRate": 0.0947627805486284,
+        "clickRate": 0.09476278054862843,
         "convRate": 0.02369077306733167,
         "gmv": 13599.66003,
         "gmvLabel": "14K GBP"
@@ -10153,7 +10153,7 @@
       "summary": "常规监控",
       "metrics": {
         "recipients": 178,
-        "openRate": 0.5762715254237288,
+        "openRate": 0.5762715254237287,
         "clickRate": 0.07344610169491526,
         "convRate": 0.022598870056497175,
         "gmv": 5386.78009,
@@ -11906,7 +11906,7 @@
       "metrics": {
         "recipients": 998,
         "openRate": 0.46410496461071793,
-        "clickRate": 0.07987889787664307,
+        "clickRate": 0.07987889787664308,
         "convRate": 0.025278058645096056,
         "gmv": 16990.789969999998,
         "gmvLabel": "17K GBP"
@@ -12000,7 +12000,7 @@
       "metrics": {
         "recipients": 803,
         "openRate": 0.49875128428927673,
-        "clickRate": 0.0947627805486284,
+        "clickRate": 0.09476278054862843,
         "convRate": 0.02369077306733167,
         "gmv": 13599.66003,
         "gmvLabel": "14K GBP"
@@ -12299,7 +12299,7 @@
       "metrics": {
         "recipients": 501,
         "openRate": 0.565128997995992,
-        "clickRate": 0.07414601202404808,
+        "clickRate": 0.0741460120240481,
         "convRate": 0.01002004008016032,
         "gmv": 9294.42004,
         "gmvLabel": "9K USD"
@@ -12532,7 +12532,7 @@
       "summary": "常规监控",
       "metrics": {
         "recipients": 178,
-        "openRate": 0.5762715254237288,
+        "openRate": 0.5762715254237287,
         "clickRate": 0.07344610169491526,
         "convRate": 0.022598870056497175,
         "gmv": 5386.78009,
@@ -15159,17 +15159,17 @@
     {
       "priority": "P1",
       "region": "ES",
-      "flow": "弃单挽回-cart abandoned flow_V1",
+      "flow": "弃单挽回-checkout abandoned flow_V1",
       "category": "Draft",
-      "issue": "Draft 状态仍有发送 · 近30天发送 313 · 打开 62.0% · 点击 8.31% · GMV 11K EUR",
+      "issue": "Draft 状态仍有发送 · 近30天发送 1,060 · 打开 44.3% · 点击 6.42% · GMV 13K EUR",
       "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
     },
     {
       "priority": "P1",
       "region": "ES",
-      "flow": "弃单挽回-checkout abandoned flow_V1",
+      "flow": "弃单挽回-cart abandoned flow_V1",
       "category": "Draft",
-      "issue": "Draft 状态仍有发送 · 近30天发送 1,060 · 打开 44.3% · 点击 6.42% · GMV 13K EUR",
+      "issue": "Draft 状态仍有发送 · 近30天发送 313 · 打开 62.0% · 点击 8.31% · GMV 11K EUR",
       "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
     },
     {
@@ -15247,6 +15247,14 @@
     {
       "priority": "P1",
       "region": "UK",
+      "flow": "弃单挽回-Cart Abandoned Flow_V1",
+      "category": "Draft",
+      "issue": "Draft 状态仍有发送 · 近30天发送 301 · 打开 60.5% · 点击 7.97% · GMV 2K GBP",
+      "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
+    },
+    {
+      "priority": "P1",
+      "region": "UK",
       "flow": "弃单挽回-Checkout Abandoned Flow_V1",
       "category": "Draft",
       "issue": "Draft 状态仍有发送 · 近30天发送 998 · 打开 46.4% · 点击 7.99% · GMV 17K GBP",
@@ -15254,10 +15262,10 @@
     },
     {
       "priority": "P1",
-      "region": "UK",
+      "region": "US",
       "flow": "弃单挽回-Cart Abandoned Flow_V1",
       "category": "Draft",
-      "issue": "Draft 状态仍有发送 · 近30天发送 301 · 打开 60.5% · 点击 7.97% · GMV 2K GBP",
+      "issue": "Draft 状态仍有发送 · 近30天发送 357 · 打开 57.1% · 点击 7.84% · GMV 12K USD",
       "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
     },
     {
@@ -15279,25 +15287,17 @@
     {
       "priority": "P1",
       "region": "US",
-      "flow": "Growave - Tier Unlocked",
-      "category": "Draft",
-      "issue": "Draft 状态仍有发送 · 近30天发送 1,239 · 打开 72.7% · 点击 19.00% · GMV 42K USD",
-      "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
-    },
-    {
-      "priority": "P1",
-      "region": "US",
-      "flow": "弃单挽回-Cart Abandoned Flow_V1",
-      "category": "Draft",
-      "issue": "Draft 状态仍有发送 · 近30天发送 357 · 打开 57.1% · 点击 7.84% · GMV 12K USD",
-      "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
-    },
-    {
-      "priority": "P1",
-      "region": "US",
       "flow": "弃单挽回-Cart Abandoned Flow_V2(Archived)",
       "category": "Draft",
       "issue": "Draft 状态仍有发送 · 近30天发送 129 · 打开 56.6% · 点击 9.30% · GMV 9K USD",
+      "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
+    },
+    {
+      "priority": "P1",
+      "region": "US",
+      "flow": "Growave - Tier Unlocked",
+      "category": "Draft",
+      "issue": "Draft 状态仍有发送 · 近30天发送 1,239 · 打开 72.7% · 点击 19.00% · GMV 42K USD",
       "action": "确认 Live / 合并 / 下线，避免与 Live 版本并存"
     },
     {
@@ -15415,6 +15415,14 @@
     {
       "priority": "P2",
       "region": "US",
+      "flow": "Sunset Unengaged Subscribers",
+      "category": "Sunset",
+      "issue": "List Hygiene 序列 · 近30天发送 4,036 · 打开 4.1% · 点击 0.27% · GMV 0 USD（低打开为预期）",
+      "action": "仅监控 list 健康，不与 Welcome/Checkout 比打开率"
+    },
+    {
+      "priority": "P2",
+      "region": "US",
       "flow": "售后相关-How to use Soc",
       "category": "Other",
       "issue": "Live 但转化偏弱 · 近30天发送 2,133 · 打开 62.4% · 点击 1.56% · GMV 3K USD",
@@ -15435,14 +15443,6 @@
       "category": "Other",
       "issue": "Live 但转化偏弱 · 近30天发送 347 · 打开 47.0% · 点击 4.35% · GMV 321 USD",
       "action": "检查 offer / CTA，或与 Checkout 序列对比"
-    },
-    {
-      "priority": "P2",
-      "region": "US",
-      "flow": "Sunset Unengaged Subscribers",
-      "category": "Sunset",
-      "issue": "List Hygiene 序列 · 近30天发送 4,036 · 打开 4.1% · 点击 0.27% · GMV 0 USD（低打开为预期）",
-      "action": "仅监控 list 健康，不与 Welcome/Checkout 比打开率"
     }
   ],
   "comparisons": {
@@ -15774,17 +15774,17 @@
             "label": "Flow 打开率",
             "kind": "rate",
             "higherIsBetter": true,
-            "current": 0.45313026731174455,
+            "current": 0.4531302673117446,
             "mom": {
               "value": 0.4198463022134788,
-              "delta": 0.033283965098265755,
-              "pct": 0.07927654697156745,
+              "delta": 0.03328396509826581,
+              "pct": 0.07927654697156758,
               "pctLabel": "+7.9%"
             },
             "yoy": {
               "value": 0.5359731423290204,
-              "delta": -0.08284287501727583,
-              "pct": -0.1545653475420242,
+              "delta": -0.08284287501727577,
+              "pct": -0.15456534754202408,
               "pctLabel": "-15.5%"
             }
           },
@@ -15915,17 +15915,17 @@
             "label": "Flow 打开率",
             "kind": "rate",
             "higherIsBetter": true,
-            "current": 0.45313026731174455,
+            "current": 0.4531302673117446,
             "mom": {
               "value": 0.4198463022134788,
-              "delta": 0.033283965098265755,
-              "pct": 0.07927654697156745,
+              "delta": 0.03328396509826581,
+              "pct": 0.07927654697156758,
               "pctLabel": "+7.9%"
             },
             "yoy": {
               "value": 0.5359731423290204,
-              "delta": -0.08284287501727583,
-              "pct": -0.1545653475420242,
+              "delta": -0.08284287501727577,
+              "pct": -0.15456534754202408,
               "pctLabel": "-15.5%"
             }
           },
@@ -16277,17 +16277,17 @@
               "label": "Flow 打开率",
               "kind": "rate",
               "higherIsBetter": true,
-              "current": 0.4742951269170757,
+              "current": 0.47429512691707587,
               "mom": {
                 "value": 0.3816263975490131,
-                "delta": 0.09266872936806259,
-                "pct": 0.24282578449296327,
+                "delta": 0.09266872936806275,
+                "pct": 0.24282578449296371,
                 "pctLabel": "+24.3%"
               },
               "yoy": {
                 "value": 0.5403063854007988,
-                "delta": -0.06601125848372308,
-                "pct": -0.12217375227715657,
+                "delta": -0.06601125848372291,
+                "pct": -0.12217375227715627,
                 "pctLabel": "-12.2%"
               }
             },
@@ -16418,17 +16418,17 @@
               "label": "Flow 打开率",
               "kind": "rate",
               "higherIsBetter": true,
-              "current": 0.4742951269170757,
+              "current": 0.47429512691707587,
               "mom": {
                 "value": 0.3816263975490131,
-                "delta": 0.09266872936806259,
-                "pct": 0.24282578449296327,
+                "delta": 0.09266872936806275,
+                "pct": 0.24282578449296371,
                 "pctLabel": "+24.3%"
               },
               "yoy": {
                 "value": 0.5403063854007988,
-                "delta": -0.06601125848372308,
-                "pct": -0.12217375227715657,
+                "delta": -0.06601125848372291,
+                "pct": -0.12217375227715627,
                 "pctLabel": "-12.2%"
               }
             },
@@ -16781,9 +16781,9 @@
               "higherIsBetter": true,
               "current": 0.4371568066478706,
               "mom": {
-                "value": 0.4081942884387743,
-                "delta": 0.02896251820909629,
-                "pct": 0.07095277672764502,
+                "value": 0.4081942884387742,
+                "delta": 0.0289625182090964,
+                "pct": 0.07095277672764531,
                 "pctLabel": "+7.1%"
               },
               "yoy": {
@@ -16800,9 +16800,9 @@
               "higherIsBetter": true,
               "current": 0.07226638818815848,
               "mom": {
-                "value": 0.06681508417729842,
-                "delta": 0.005451304010860053,
-                "pct": 0.08158792401420378,
+                "value": 0.06681508417729844,
+                "delta": 0.005451304010860039,
+                "pct": 0.08158792401420356,
                 "pctLabel": "+8.2%"
               },
               "yoy": {
@@ -16922,9 +16922,9 @@
               "higherIsBetter": true,
               "current": 0.4371568066478706,
               "mom": {
-                "value": 0.4081942884387743,
-                "delta": 0.02896251820909629,
-                "pct": 0.07095277672764502,
+                "value": 0.4081942884387742,
+                "delta": 0.0289625182090964,
+                "pct": 0.07095277672764531,
                 "pctLabel": "+7.1%"
               },
               "yoy": {
@@ -16941,9 +16941,9 @@
               "higherIsBetter": true,
               "current": 0.07226638818815848,
               "mom": {
-                "value": 0.06681508417729842,
-                "delta": 0.005451304010860053,
-                "pct": 0.08158792401420378,
+                "value": 0.06681508417729844,
+                "delta": 0.005451304010860039,
+                "pct": 0.08158792401420356,
                 "pctLabel": "+8.2%"
               },
               "yoy": {
@@ -17302,9 +17302,9 @@
               "higherIsBetter": true,
               "current": 0.11468525611967358,
               "mom": {
-                "value": 0.104847568782026,
-                "delta": 0.009837687337647574,
-                "pct": 0.09382847358244178,
+                "value": 0.10484756878202599,
+                "delta": 0.009837687337647588,
+                "pct": 0.09382847358244192,
                 "pctLabel": "+9.4%"
               },
               "yoy": {
@@ -17443,9 +17443,9 @@
               "higherIsBetter": true,
               "current": 0.11468525611967358,
               "mom": {
-                "value": 0.104847568782026,
-                "delta": 0.009837687337647574,
-                "pct": 0.09382847358244178,
+                "value": 0.10484756878202599,
+                "delta": 0.009837687337647588,
+                "pct": 0.09382847358244192,
                 "pctLabel": "+9.4%"
               },
               "yoy": {
@@ -17783,17 +17783,17 @@
               "label": "Flow 打开率",
               "kind": "rate",
               "higherIsBetter": true,
-              "current": 0.4427052366043476,
+              "current": 0.4427052366043474,
               "mom": {
                 "value": 0.374342826410231,
-                "delta": 0.0683624101941166,
-                "pct": 0.182619794934177,
+                "delta": 0.06836241019411643,
+                "pct": 0.18261979493417654,
                 "pctLabel": "+18.3%"
               },
               "yoy": {
                 "value": 0.5177650845616758,
-                "delta": -0.07505984795732823,
-                "pct": -0.14496892547490262,
+                "delta": -0.0750598479573284,
+                "pct": -0.14496892547490295,
                 "pctLabel": "-14.5%"
               }
             },
@@ -17802,17 +17802,17 @@
               "label": "Flow 点击率",
               "kind": "rate",
               "higherIsBetter": true,
-              "current": 0.0767511861526076,
+              "current": 0.07675118615260759,
               "mom": {
                 "value": 0.05908387032814513,
-                "delta": 0.017667315824462473,
-                "pct": 0.2990209633583616,
+                "delta": 0.01766731582446246,
+                "pct": 0.29902096335836137,
                 "pctLabel": "+29.9%"
               },
               "yoy": {
                 "value": 0.13188432816136544,
-                "delta": -0.05513314200875784,
-                "pct": -0.41804164890084866,
+                "delta": -0.05513314200875785,
+                "pct": -0.4180416489008488,
                 "pctLabel": "-41.8%"
               }
             },
@@ -17924,17 +17924,17 @@
               "label": "Flow 打开率",
               "kind": "rate",
               "higherIsBetter": true,
-              "current": 0.4427052366043476,
+              "current": 0.4427052366043474,
               "mom": {
                 "value": 0.374342826410231,
-                "delta": 0.0683624101941166,
-                "pct": 0.182619794934177,
+                "delta": 0.06836241019411643,
+                "pct": 0.18261979493417654,
                 "pctLabel": "+18.3%"
               },
               "yoy": {
                 "value": 0.5177650845616758,
-                "delta": -0.07505984795732823,
-                "pct": -0.14496892547490262,
+                "delta": -0.0750598479573284,
+                "pct": -0.14496892547490295,
                 "pctLabel": "-14.5%"
               }
             },
@@ -17943,17 +17943,17 @@
               "label": "Flow 点击率",
               "kind": "rate",
               "higherIsBetter": true,
-              "current": 0.0767511861526076,
+              "current": 0.07675118615260759,
               "mom": {
                 "value": 0.05908387032814513,
-                "delta": 0.017667315824462473,
-                "pct": 0.2990209633583616,
+                "delta": 0.01766731582446246,
+                "pct": 0.29902096335836137,
                 "pctLabel": "+29.9%"
               },
               "yoy": {
                 "value": 0.13188432816136544,
-                "delta": -0.05513314200875784,
-                "pct": -0.41804164890084866,
+                "delta": -0.05513314200875785,
+                "pct": -0.4180416489008488,
                 "pctLabel": "-41.8%"
               }
             }
@@ -18814,9 +18814,9 @@
                 "pctLabel": "-36.8%"
               },
               "yoy": {
-                "value": 0.11554334570765662,
-                "delta": -0.06512352027124765,
-                "pct": -0.5636284796185556,
+                "value": 0.1155433457076566,
+                "delta": -0.06512352027124763,
+                "pct": -0.5636284796185553,
                 "pctLabel": "-56.4%"
               }
             },
@@ -18955,9 +18955,9 @@
                 "pctLabel": "-36.8%"
               },
               "yoy": {
-                "value": 0.11554334570765662,
-                "delta": -0.06512352027124765,
-                "pct": -0.5636284796185556,
+                "value": 0.1155433457076566,
+                "delta": -0.06512352027124763,
+                "pct": -0.5636284796185553,
                 "pctLabel": "-56.4%"
               }
             }
@@ -19291,9 +19291,9 @@
               "higherIsBetter": true,
               "current": 0.47360818418060746,
               "mom": {
-                "value": 0.4604003858427618,
-                "delta": 0.013207798337845689,
-                "pct": 0.02868763524962918,
+                "value": 0.4604003858427617,
+                "delta": 0.013207798337845744,
+                "pct": 0.028687635249629306,
                 "pctLabel": "+2.9%"
               },
               "yoy": {
@@ -19432,9 +19432,9 @@
               "higherIsBetter": true,
               "current": 0.47360818418060746,
               "mom": {
-                "value": 0.4604003858427618,
-                "delta": 0.013207798337845689,
-                "pct": 0.02868763524962918,
+                "value": 0.4604003858427617,
+                "delta": 0.013207798337845744,
+                "pct": 0.028687635249629306,
                 "pctLabel": "+2.9%"
               },
               "yoy": {
@@ -20301,9 +20301,9 @@
                 "pctLabel": "+1.2%"
               },
               "yoy": {
-                "value": 0.50380741278555,
-                "delta": -0.08108713564225778,
-                "pct": -0.16094867519699085,
+                "value": 0.5038074127855499,
+                "delta": -0.08108713564225767,
+                "pct": -0.16094867519699066,
                 "pctLabel": "-16.1%"
               }
             },
@@ -20442,9 +20442,9 @@
                 "pctLabel": "+1.2%"
               },
               "yoy": {
-                "value": 0.50380741278555,
-                "delta": -0.08108713564225778,
-                "pct": -0.16094867519699085,
+                "value": 0.5038074127855499,
+                "delta": -0.08108713564225767,
+                "pct": -0.16094867519699066,
                 "pctLabel": "-16.1%"
               }
             },
@@ -21137,17 +21137,17 @@
               "label": "合计点击率",
               "kind": "rate",
               "higherIsBetter": true,
-              "current": 0.012098397482415988,
+              "current": 0.01209839748241599,
               "mom": {
                 "value": 0.020633293582123246,
-                "delta": -0.008534896099707258,
-                "pct": -0.4136468114378947,
+                "delta": -0.008534896099707256,
+                "pct": -0.41364681143789467,
                 "pctLabel": "-41.4%"
               },
               "yoy": {
                 "value": 0.03306239379386775,
-                "delta": -0.020963996311451766,
-                "pct": -0.6340737589103443,
+                "delta": -0.020963996311451762,
+                "pct": -0.6340737589103442,
                 "pctLabel": "-63.4%"
               }
             }
@@ -21316,7 +21316,7 @@
               "label": "Flow 点击率",
               "kind": "rate",
               "higherIsBetter": true,
-              "current": 0.03058467466266866,
+              "current": 0.030584674662668662,
               "mom": {
                 "value": 0.07192884912280702,
                 "delta": -0.041344174460138355,
@@ -21324,9 +21324,9 @@
                 "pctLabel": "-57.5%"
               },
               "yoy": {
-                "value": 0.03464393258426967,
-                "delta": -0.004059257921601011,
-                "pct": -0.11717081805672797,
+                "value": 0.03464393258426966,
+                "delta": -0.0040592579216010005,
+                "pct": -0.11717081805672769,
                 "pctLabel": "-11.7%"
               }
             },
@@ -21457,7 +21457,7 @@
               "label": "Flow 点击率",
               "kind": "rate",
               "higherIsBetter": true,
-              "current": 0.03058467466266866,
+              "current": 0.030584674662668662,
               "mom": {
                 "value": 0.07192884912280702,
                 "delta": -0.041344174460138355,
@@ -21465,9 +21465,9 @@
                 "pctLabel": "-57.5%"
               },
               "yoy": {
-                "value": 0.03464393258426967,
-                "delta": -0.004059257921601011,
-                "pct": -0.11717081805672797,
+                "value": 0.03464393258426966,
+                "delta": -0.0040592579216010005,
+                "pct": -0.11717081805672769,
                 "pctLabel": "-11.7%"
               }
             }
